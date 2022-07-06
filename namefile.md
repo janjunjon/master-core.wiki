@@ -123,10 +123,8 @@ nz より上層での QV の与え方は、[PARAM_MKINIT_REAL_GrADS] の (upper_
 
 | flag | 変数名(name) | 説明 | 単位 |データタイプ(dtype) |
 |:---|:---|:---|:---|:---|
-| |lon |緯度 |[deg.] |linear, map
- |
-| |lat |経度 |[deg.] |linear, map
- |
+| |lon |緯度 |[deg.] |linear, map |
+| |lat |経度 |[deg.] |linear, map |
 | |plev |気圧 |[Pa]  |levels, map |
 |* |HGT |高度(ジオポテンシャル) |[m] |map |
 |* |DENS |密度 |[kg/m3] |map |
