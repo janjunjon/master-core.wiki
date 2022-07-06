@@ -1,9 +1,5 @@
 ### バイナリ形式データの入力
-バイナリデータを入力ファイルとして用いる場合は、GrADSで使われる形式に従ってデータを用意し
-ておく必要がある。GrADSのデータ形式は、http://cola.gmu.edu/grads/gadoc/aboutgriddeddata.
-html#structure を参照いただきたい。
-GrADS 形式データの [PARAM_MKINIT_REAL_(ATMOS|OCEAN|LAND)] の設定例は以下の通りであ
-る。
+バイナリデータを入力ファイルとして用いる場合は、GrADSで使われる形式に従ってデータを用意しておく必要がある。GrADSのデータ形式は、ttp://cola.gmu.edu/grads/gadoc/aboutgriddeddata.html#structure を参照いただきたい。GrADS 形式データの [PARAM_MKINIT_REAL_(ATMOS|OCEAN|LAND)] の設定例は以下の通りである。
 
 
 ```
@@ -34,11 +30,7 @@ GrADS 形式データの [PARAM_MKINIT_REAL_(ATMOS|OCEAN|LAND)] の設定例は�
 /
 ```
 
-(FILETYPE_ORG) は"GrADS"に設定する。SCALE-RM では、バイナリデータ (GrADS 形式) のファ
-イル名やデータ構造について、「ctl」ファイルの代わりに、(BASENAME_ORG) で指定するネームリス
-トファイルで指定する。ネームリストファイルは、予め用意しておく必要がある。
-バイナリデータのファイル名やデータ構造の情報を与えるネームリストファイル(namelist.grads_boundary*)
-の一例を下記に示す。
+(FILETYPE_ORG) は"GrADS"に設定する。SCALE-RM では、バイナリデータ (GrADS 形式) のファイル名やデータ構造について、**「ctl」ファイルの代わりに、(BASENAME_ORG) で指定するネームリストファイルで指定する**。ネームリストファイルは、予め用意しておく必要がある。バイナリデータのファイル名やデータ構造の情報を与えるネームリストファイル(namelist.grads_boundary*)の一例を下記に示す。
 
 
 ```
@@ -80,20 +72,16 @@ GrADS 形式データの [PARAM_MKINIT_REAL_(ATMOS|OCEAN|LAND)] の設定例は�
 ```
 
 
-格子数のデフォルト値は [GrADS_DIMS] の nx, ny, nz で指定する。また、入力データに関する設
-定は、各変数ごとに [GrADS_ITEM] を用意し指定する。[GrADS_ITEM] に関する説明は、表 4.1.3 に
-示す。
-入力ファイルのベース名は、ネームリストファイル内の fname で設定する。fname="filename"
-と指定されている場合、入力ファイルが１つのとき ((NUMBER_OF_FILES)=1) は、入力ファイルは
-「filename.grd」という名前で準備する。入力ファイルが複数あるとき、もしくは、(BASENAME_ADD_NUM)
-= .true. の場合には、「filename_XXXXX.grd」と番号付けされたファイルを準備する。
-ある変数の格子数がデフォルト値と異なる場合には、[GrADS_ITEM] の nx, ny, nz でその変数の
-格子数を設定する。例えば、ある層から上では、比湿 (QV) や相対湿度 (RH) のデータが利用できな
-い場合がある。その場合には、データが存在する層数を nz で指定する。
-nz より上層での QV の与え方は、[PARAM_MKINIT_REAL_GrADS] の (upper_qv_type) で指定さ
-れる。(upper_qv_type)=ZERO の場合、QV=0 と設定される。(upper_qv_type)=COPY の場合、湿
-度の入力データが存在する最上層の RH をデータの存在しない上層にコピーして、QV の値を決め
-る。デフォルトの設定は’ZERO’ である。
+格子数のデフォルト値は [GrADS_DIMS] の nx, ny, nz で指定する。また、入力データに関する設定は、各変数ごとに [GrADS_ITEM] を用意し指定する。[GrADS_ITEM] に関する説明は、表 4.1.3 に示す。
+
+入力ファイルのベース名は、ネームリストファイル内の fname で設定する。fname="filename"と指定されている場合、入力ファイルが１つのとき ((NUMBER_OF_FILES)=1) は、入力ファイルは「filename.grd」という名前で準備する。
+
+入力ファイルが複数あるとき、もしくは、(BASENAME_ADD_NUM)= .true. の場合には、「filename_XXXXX.grd」と番号付けされたファイルを準備する。
+
+
+ある変数の格子数がデフォルト値と異なる場合には、[GrADS_ITEM] の nx, ny, nz でその変数の格子数を設定する。例えば、ある層から上では、比湿 (QV) や相対湿度 (RH) のデータが利用できない場合がある。その場合には、データが存在する層数を nz で指定する。
+
+nz より上層での QV の与え方は、[PARAM_MKINIT_REAL_GrADS] の (upper_qv_type) で指定される。(upper_qv_type)=ZERO の場合、QV=0 と設定される。(upper_qv_type)=COPY の場合、湿度の入力データが存在する最上層の RH をデータの存在しない上層にコピーして、QV の値を決める。デフォルトの設定は’ZERO’ である。
 
 
 ```
