@@ -1,5 +1,5 @@
 ### バイナリ形式データの入力
-バイナリデータを入力ファイルとして用いる場合は、GrADSで使われる形式に従ってデータを用意しておく必要がある。GrADSのデータ形式は、ttp://cola.gmu.edu/grads/gadoc/aboutgriddeddata.html#structure を参照いただきたい。GrADS 形式データの [PARAM_MKINIT_REAL_(ATMOS|OCEAN|LAND)] の設定例は以下の通りである。
+バイナリデータを入力ファイルとして用いる場合は、GrADSで使われる形式に従ってデータを用意しておく必要がある。GrADSのデータ形式は、http://cola.gmu.edu/grads/gadoc/aboutgriddeddata.html #structure を参照いただきたい。GrADS 形式データの [PARAM_MKINIT_REAL_(ATMOS|OCEAN|LAND)] の設定例は以下の通りである。
 
 
 ```
