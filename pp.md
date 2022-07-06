@@ -13,6 +13,7 @@ X 方向 、Y 方向それぞれ **(IMAXG)** = 90、**(JMAXG)** = 90 である�
 
 
 ```
+# 各 MPI プロセスが担当する格子数
 &PARAM_PRC_CARTESC
     PRC_NUM_X = 2,
     PRC_NUM_Y = 2,
@@ -20,12 +21,14 @@ X 方向 、Y 方向それぞれ **(IMAXG)** = 90、**(JMAXG)** = 90 である�
     PRC_PERIODIC_Y = .false.,
 /
 
+# 領域全体の総格子点数
 &PARAM_INDEX_GRID_CARTESC_INDEX
     KMAX = 36,
     IMAXG = 90,
     JMAXG = 90,
 /
 
+# 各方向の格子幅
 &PARAM_GRID_CARTESC
     DX = 20000.0,
     DY = 20000.0,
