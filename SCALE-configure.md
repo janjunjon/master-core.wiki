@@ -3,5 +3,6 @@
 ## `experiments`
 - [[pp]]
 - [[init]]
+    - [[init/namefile]]
 - [[run]]
 - [[net2g]]
