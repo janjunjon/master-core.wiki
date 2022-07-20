@@ -1,4 +1,5 @@
 ## [[実験セットの準備]]
+- [USER.sh](https://github.com/janjunjon/core/wiki/usersh)
 
 ## `experiments`
 - [地形データの作成：pp](https://github.com/janjunjon/core/wiki/pp)
