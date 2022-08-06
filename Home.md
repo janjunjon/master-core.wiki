@@ -1,9 +1,12 @@
-## [[実験セットの準備]]
-- [USER.sh](https://github.com/janjunjon/core/wiki/USER.sh-%E3%81%AE%E7%B7%A8%E9%9B%86)
+## HOME
+本章では、以下の流れ (図 3.2.1 も参照) に従う簡単な場合を例にして、現実大気実験の基本的な実行手順を示す。
 
-## `experiments`
-- [地形データの作成：pp](https://github.com/janjunjon/core/wiki/pp)
-- [初期値/境界値データの作成：init](https://github.com/janjunjon/core/wiki/init)
-    - [namefile](https://github.com/janjunjon/core/wiki/namefile)
-- [run](https://github.com/janjunjon/core/wiki/run)
-- [net2g](https://github.com/janjunjon/core/wiki/net2g)
+1. 入力データの準備（入力データは各自で準備しなければならない)
+2. pp : 地形データの作成
+3. init : 初期値・境界値データの作成
+4. run : シミュレーションの実行
+5. net2g : 出力データを netCDF から GrADS 形式に変換（オプション）
+
+これ以降の説明では、scale-5.4.4/scale-rm/test/tutorial/の絶対パスを${Tutorial_DIR}と書くことにする。
+本章のチュートリアルで用いる計算領域の設定を表 3.2.1 に示す。また、対象とする計算領域を図3.2.2 に示す。本チュートリアルの目的は、SCALE-RM を用いて現実大気実験を実施する方法を短時間で学ぶことである。そのために、計算が短時間で終わるように実験を設定している。したがって、この設定が物理的に妥当な実験として適切とは限らないことに注意が必要である。実際の研究を行うときには、必要に応じて実験設定を検討すべきである。
+
